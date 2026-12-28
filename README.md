@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/github/v/release/AstraStudiosPvt/iOS-Keyboard?label=Latest%20Release&color=007AFF&style=for-the-badge" alt="Latest Release" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Android%2010%2B%20(arm64)-34C759?style=for-the-badge" alt="Android 10+" />
-  <img src="https://img.shields.io/badge/Version-2.2.4-111827?style=for-the-badge" alt="Version 2.2.4" />
+  <img src="https://img.shields.io/badge/Version-2.2.5-111827?style=for-the-badge" alt="Version 2.2.5" />
   <a href="https://t.me/AastraStudios">
     <img src="https://img.shields.io/badge/Telegram-AastraStudios-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" />
   </a>
@@ -35,7 +35,7 @@
 
 <p align="center">
   <a href="https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20Version-v2.2.4%20APK-007AFF?style=for-the-badge" alt="Download Latest Version" />
+    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20Version-v2.2.5%20APK-007AFF?style=for-the-badge" alt="Download Latest Version" />
   </a>
 </p>
 
@@ -96,25 +96,31 @@ Designed to feel refined, fast, and expressive out of the box, it combines curat
 ### Liquid Glass Auto-Updater
 - Automatically checks this repository's [latest GitHub Release](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) once per launch.
 - When a newer version is published, displays a native **iOS Liquid Glass update sheet** with app icon, changelog, file size, and an inline progress bar downloader.
-- Tap the version label (`V 2.2.4`) inside the navigation drawer anytime to check for updates manually.
+- Tap the version label (`V 2.2.5`) inside the navigation drawer anytime to check for updates manually.
 
 ### Privacy & Polish
 - Clean **in-app Liquid UI Privacy Policy**, direct APK share from inside the app, iOS-style exit confirmation dialog, zero built-in cross-promo popups, and automatic panel crash protection.
 
 ---
 
-## What's New in `v2.2.4`
+## What's New in `v2.2.5` (Mega Upgrade)
 
-- **Added:** **Direct 1-Tap In-App APK Installer** — downloads right inside the Liquid Glass update sheet and launches the Android Package Installer directly (`REQUEST_INSTALL_PACKAGES` + `FileProvider`), auto-resuming after enabling *"Install unknown apps"* once. No Downloads folder needed!
-- **From `v2.2.1`:** Added **11 new Kaomoji & aesthetic symbol categories** (`511` unique items) seamlessly available even on in-place updates.
-- **From `v2.2.0`:** Reordered Quick Messages so **Good Morning**, **Good Night**, **Sweet & Caring**, and **Aesthetic Replies** appear first (with **Greetings** moved to the back).
-- **From `v2.1.9`:** Fixed Quick Messages scroll auto-back crash, added **Text Sticker swipe-left theme switching (10 themes)**, **8 studio key-tap WAV sounds**, **8 handcrafted offline iOS themes**, and **8 new Unicode fonts (`18` extra total)**.
+- **~8.5 MB Smaller APK + Cleaner Permissions:** Removed dead Meta Audience Network runtime dex, unused premium Lottie/image bloat, converted **179 heavy PNG drawables to WebP**, and stripped unused `BILLING`, `LOCATION`, `GET_TASKS`, and `BROADCAST_CLOSE_SYSTEM_DIALOGS` permissions.
+- **Daily Check-In Coins Streak (`Rewards`):** 7-day reward streak (`+5` to `+30` coins) with optional **Watch Ad for 2× Bonus**.
+- **Smart Clipboard 2.0 & 1-Tap OTP Pill:** Filter pills (`All` / `Pinned` / `Links` / `OTP`), optional **24h auto-clear** toggle, and automatic **1-tap OTP paste pill** on the keyboard strip.
+- **Inline AI Quick Rewrite Chips (BYOK):** 1-tap `Fix`, `EN`, `Polite`, and `Short` chips right on the keyboard strip.
+- **Backspace Swipe-Left Word Delete:** Smooth word-by-word deletion with soft haptic ticks (complements native Spacebar trackpad cursor glide).
+- **Taptic Haptic Strength Presets (`Key Sound`):** Choose `Off` / `Soft` / `Medium` / `Crisp` with live Test button.
+- **Text Sticker Studio 2.0:** Swipe **LEFT** for 10 themes, swipe **UP** for font & card styles (`Solid` / `Frosted` / `Outline`), tap **★** to save Favorites.
+- **Backup & Restore (`Drawer`):** 1-file JSON export/import for settings, streak, clipboard toggle & sticker favorites (raw BYOK API key excluded for safety).
+- **Hardened Auto-Updater + Fresh FAQs:** SHA-256 checksum verification, 3× auto-retry, GitHub rate-limit handling, silent AdMob fallback ready behind Unity Ads, and all outdated billing FAQs replaced with accurate free-coins FAQs.
+- **From `v2.2.4`:** Direct 1-tap in-app APK installer (`REQUEST_INSTALL_PACKAGES` + `FileProvider`).
 
 ---
 
 ## Installation
 
-1. Go to [**Releases**](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) and download **`IOS_KEYBORD_V2.2.4.apk`**.
+1. Go to [**Releases**](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) and download **`IOS_KEYBORD_V2.2.5.apk`**.
 2. Open the downloaded file on your Android device (Android 10 / SDK 29+, `arm64-v8a`).
 3. If prompted, allow **Install unknown apps** for your browser or file manager.
 4. Open **iOS Keyboard**, tap **Enable Keyboard** → select **iOS Keyboard** as your active input method.
@@ -134,7 +140,7 @@ Designed to feel refined, fast, and expressive out of the box, it combines curat
 | --- | --- |
 | **App Name** | iOS Keyboard |
 | **Package ID** | `com.keyboard.ios` |
-| **Latest Version** | `2.2.4` (`versionCode: 224`) |
+| **Latest Version** | `2.2.5` (`versionCode: 225`) |
 | **Architecture** | `arm64-v8a` |
 | **Minimum Android** | Android 10 (API 29) |
 | **Target SDK** | Android 16 (API 36) |
