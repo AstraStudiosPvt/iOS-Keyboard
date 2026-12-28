@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/github/v/release/AstraStudiosPvt/iOS-Keyboard?label=Latest%20Release&color=007AFF&style=for-the-badge" alt="Latest Release" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Android%2010%2B%20(arm64)-34C759?style=for-the-badge" alt="Android 10+" />
-  <img src="https://img.shields.io/badge/Version-2.2.6-111827?style=for-the-badge" alt="Version 2.2.6" />
+  <img src="https://img.shields.io/badge/Version-2.2.7-111827?style=for-the-badge" alt="Version 2.2.7" />
   <a href="https://t.me/AastraStudios">
     <img src="https://img.shields.io/badge/Telegram-AastraStudios-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" />
   </a>
@@ -35,7 +35,7 @@
 
 <p align="center">
   <a href="https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20Version-v2.2.6%20APK-007AFF?style=for-the-badge" alt="Download Latest Version" />
+    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20Version-v2.2.7%20APK-007AFF?style=for-the-badge" alt="Download Latest Version" />
   </a>
 </p>
 
@@ -96,29 +96,26 @@ Designed to feel refined, fast, and expressive out of the box, it combines curat
 ### Liquid Glass Auto-Updater
 - Automatically checks this repository's [latest GitHub Release](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) once per launch.
 - When a newer version is published, displays a native **iOS Liquid Glass update sheet** with app icon, changelog, file size, and an inline progress bar downloader.
-- Tap the version label (`V 2.2.6`) inside the navigation drawer anytime to check for updates manually.
+- Tap the version label (`V 2.2.7`) inside the navigation drawer anytime to check for updates manually.
 
 ### Privacy & Polish
 - Clean **in-app Liquid UI Privacy Policy**, direct APK share from inside the app, iOS-style exit confirmation dialog, zero built-in cross-promo popups, and automatic panel crash protection.
 
 ---
 
-## What's New in `v2.2.6`
+## What's New in `v2.2.7`
 
-- **Removed BYOK:** Clean built-in AI experience — **10/10 free daily AI credits** + optional **+5 free credits** per rewarded ad.
-- **Inline AI Chips (Free Credits):** `Fix`, `EN`, `Polite`, and `Short` chips now run directly with built-in AI credits (no API key needed).
-- **Quick Domains on `.` Key:** Long-press period (`.`) for `.com`, `.in`, `@gmail.com`, `.org`, and `.net`.
-- **Typing Stats & Text Shortcuts (`Drawer`):** Live Today/All-Time Words, Coins & Streak card + quick link to Text Shortcuts.
-- **Backspace Swipe Preview Bubble:** Live floating red pill shows the exact deleted word(s) as you swipe left.
-- **Backup File Picker (`ACTION_OPEN_DOCUMENT`):** Import JSON backup files straight from storage (no copy-paste needed).
-- **Improved Liquid Glass Update UI:** Same compact card size with cleaner bullet layout, visible scrollbar, and every update change easy to scroll & read.
-- **~2.1 MB Smaller APK:** Optimized **241 sticker PNGs** and **3 Lottie animations** with zero visual/filename breaks (WhatsApp Status Saver kept intact!).
+- **Top Update Notification (Background WorkManager):** Automatically checks GitHub every 4 hours even when the app is closed and pops a high-priority heads-up notification (tap to open & install directly).
+- **Live Offline Mini Calculator:** Type `25*4`, `120+35`, or `15% of 1200` anywhere to get a live `= 100 ↵` pill right above the keys.
+- **Pro Text-Editor Toolbar (`Edit` Pill):** Instant `←`, `→`, `Select All`, `Copy`, `Cut`, and `Paste` toolbar on the keyboard strip.
+- **Snippet Vault (`Drawer`):** Ready-made templates (UPI/Payment, Busy Reply, Intro, Address, Insta Bio, Thank You) + save/delete your own custom snippets (included in Backup & Restore).
+- **From `v2.2.6`:** Clean built-in AI (`10/10` + `+5` ad bonus, no BYOK), `.com/.in/@gmail.com` quick domains, Typing Stats, Backspace swipe preview bubble, Backup file picker & compact scrollable Update UI.
 
 ---
 
 ## Installation
 
-1. Go to [**Releases**](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) and download **`IOS_KEYBORD_V2.2.6.apk`**.
+1. Go to [**Releases**](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) and download **`IOS_KEYBORD_V2.2.7.apk`**.
 2. Open the downloaded file on your Android device (Android 10 / SDK 29+, `arm64-v8a`).
 3. If prompted, allow **Install unknown apps** for your browser or file manager.
 4. Open **iOS Keyboard**, tap **Enable Keyboard** → select **iOS Keyboard** as your active input method.
@@ -138,7 +135,7 @@ Designed to feel refined, fast, and expressive out of the box, it combines curat
 | --- | --- |
 | **App Name** | iOS Keyboard |
 | **Package ID** | `com.keyboard.ios` |
-| **Latest Version** | `2.2.6` (`versionCode: 226`) |
+| **Latest Version** | `2.2.7` (`versionCode: 227`) |
 | **Architecture** | `arm64-v8a` |
 | **Minimum Android** | Android 10 (API 29) |
 | **Target SDK** | Android 16 (API 36) |
