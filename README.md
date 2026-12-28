@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/github/v/release/AstraStudiosPvt/iOS-Keyboard?label=Latest%20Release&color=007AFF&style=for-the-badge" alt="Latest Release" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Android%2010%2B%20(arm64)-34C759?style=for-the-badge" alt="Android 10+" />
-  <img src="https://img.shields.io/badge/Version-2.2.2-111827?style=for-the-badge" alt="Version 2.2.2" />
+  <img src="https://img.shields.io/badge/Version-2.2.3-111827?style=for-the-badge" alt="Version 2.2.3" />
   <a href="https://t.me/AastraStudios">
     <img src="https://img.shields.io/badge/Telegram-AastraStudios-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" />
   </a>
@@ -35,7 +35,7 @@
 
 <p align="center">
   <a href="https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20Version-v2.2.2%20APK-007AFF?style=for-the-badge" alt="Download Latest Version" />
+    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20Version-v2.2.3%20APK-007AFF?style=for-the-badge" alt="Download Latest Version" />
   </a>
 </p>
 
@@ -96,16 +96,16 @@ Designed to feel refined, fast, and expressive out of the box, it combines curat
 ### Liquid Glass Auto-Updater
 - Automatically checks this repository's [latest GitHub Release](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) once per launch.
 - When a newer version is published, displays a native **iOS Liquid Glass update sheet** with app icon, changelog, file size, and an inline progress bar downloader.
-- Tap the version label (`V 2.2.2`) inside the navigation drawer anytime to check for updates manually.
+- Tap the version label (`V 2.2.3`) inside the navigation drawer anytime to check for updates manually.
 
 ### Privacy & Polish
 - Clean **in-app Liquid UI Privacy Policy**, direct APK share from inside the app, iOS-style exit confirmation dialog, zero built-in cross-promo popups, and automatic panel crash protection.
 
 ---
 
-## What's New in `v2.2.2`
+## What's New in `v2.2.3`
 
-- **Added:** Native **Liquid Glass GitHub Releases Auto-Update Checker** (auto-checks on launch + tap version label in drawer to check manually; inline progress downloader & Light/Dark frosted glass UI).
+- **Added:** **Mandatory (Force) Liquid Glass Auto-Update** — when a newer GitHub release is published, the frosted Glass update sheet requires updating (no *Later* button, inline progress bar downloader, and Light/Dark UI).
 - **From `v2.2.1`:** Added **11 new Kaomoji & aesthetic symbol categories** (`511` unique items) seamlessly available even on in-place updates.
 - **From `v2.2.0`:** Reordered Quick Messages so **Good Morning**, **Good Night**, **Sweet & Caring**, and **Aesthetic Replies** appear first (with **Greetings** moved to the back).
 - **From `v2.1.9`:** Fixed Quick Messages scroll auto-back crash, added **Text Sticker swipe-left theme switching (10 themes)**, **8 studio key-tap WAV sounds**, **8 handcrafted offline iOS themes**, and **8 new Unicode fonts (`18` extra total)**.
@@ -114,7 +114,7 @@ Designed to feel refined, fast, and expressive out of the box, it combines curat
 
 ## Installation
 
-1. Go to [**Releases**](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) and download **`IOS_KEYBORD_V2.2.2.apk`**.
+1. Go to [**Releases**](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) and download **`IOS_KEYBORD_V2.2.3.apk`**.
 2. Open the downloaded file on your Android device (Android 10 / SDK 29+, `arm64-v8a`).
 3. If prompted, allow **Install unknown apps** for your browser or file manager.
 4. Open **iOS Keyboard**, tap **Enable Keyboard** → select **iOS Keyboard** as your active input method.
@@ -134,7 +134,7 @@ Designed to feel refined, fast, and expressive out of the box, it combines curat
 | --- | --- |
 | **App Name** | iOS Keyboard |
 | **Package ID** | `com.keyboard.ios` |
-| **Latest Version** | `2.2.2` (`versionCode: 222`) |
+| **Latest Version** | `2.2.3` (`versionCode: 222`) |
 | **Architecture** | `arm64-v8a` |
 | **Minimum Android** | Android 10 (API 29) |
 | **Target SDK** | Android 16 (API 36) |
