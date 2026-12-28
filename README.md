@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/github/v/release/AstraStudiosPvt/iOS-Keyboard?label=Latest%20Release&color=007AFF&style=for-the-badge" alt="Latest Release" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Android%2010%2B%20(arm64)-34C759?style=for-the-badge" alt="Android 10+" />
-  <img src="https://img.shields.io/badge/Version-2.2.5-111827?style=for-the-badge" alt="Version 2.2.5" />
+  <img src="https://img.shields.io/badge/Version-2.2.6-111827?style=for-the-badge" alt="Version 2.2.6" />
   <a href="https://t.me/AastraStudios">
     <img src="https://img.shields.io/badge/Telegram-AastraStudios-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" />
   </a>
@@ -35,7 +35,7 @@
 
 <p align="center">
   <a href="https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20Version-v2.2.5%20APK-007AFF?style=for-the-badge" alt="Download Latest Version" />
+    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20Version-v2.2.6%20APK-007AFF?style=for-the-badge" alt="Download Latest Version" />
   </a>
 </p>
 
@@ -88,39 +88,37 @@ Designed to feel refined, fast, and expressive out of the box, it combines curat
 ### Frosted Clipboard Manager
 - Long-press any clipboard item to open a sleek **in-panel frosted overlay** (zero keyboard flicker, native vector icons, auto Light/Dark mode) to **Pin/Unpin**, **Paste**, or **Delete**. Pinned clips stay neatly at the top.
 
-### AI Assistant & BYOK
+### AI Assistant
 - Built-in AI tools with **7 quick prompt mode chips** on the Ask AI screen.
-- Optional **+5 free credits** via rewarded video when daily free credits run out.
-- **BYOK (Bring Your Own Key)** support for unlimited personal API usage.
+- **10/10 free daily AI credits** built in — plus optional **+5 free credits** per rewarded video whenever credits run out.
+- **Inline AI Rewrite Chips** (`Fix`, `EN`, `Polite`, `Short`) right on the keyboard top strip.
 
 ### Liquid Glass Auto-Updater
 - Automatically checks this repository's [latest GitHub Release](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) once per launch.
 - When a newer version is published, displays a native **iOS Liquid Glass update sheet** with app icon, changelog, file size, and an inline progress bar downloader.
-- Tap the version label (`V 2.2.5`) inside the navigation drawer anytime to check for updates manually.
+- Tap the version label (`V 2.2.6`) inside the navigation drawer anytime to check for updates manually.
 
 ### Privacy & Polish
 - Clean **in-app Liquid UI Privacy Policy**, direct APK share from inside the app, iOS-style exit confirmation dialog, zero built-in cross-promo popups, and automatic panel crash protection.
 
 ---
 
-## What's New in `v2.2.5` (Mega Upgrade)
+## What's New in `v2.2.6`
 
-- **~8.5 MB Smaller APK + Cleaner Permissions:** Removed dead Meta Audience Network runtime dex, unused premium Lottie/image bloat, converted **179 heavy PNG drawables to WebP**, and stripped unused `BILLING`, `LOCATION`, `GET_TASKS`, and `BROADCAST_CLOSE_SYSTEM_DIALOGS` permissions.
-- **Daily Check-In Coins Streak (`Rewards`):** 7-day reward streak (`+5` to `+30` coins) with optional **Watch Ad for 2× Bonus**.
-- **Smart Clipboard 2.0 & 1-Tap OTP Pill:** Filter pills (`All` / `Pinned` / `Links` / `OTP`), optional **24h auto-clear** toggle, and automatic **1-tap OTP paste pill** on the keyboard strip.
-- **Inline AI Quick Rewrite Chips (BYOK):** 1-tap `Fix`, `EN`, `Polite`, and `Short` chips right on the keyboard strip.
-- **Backspace Swipe-Left Word Delete:** Smooth word-by-word deletion with soft haptic ticks (complements native Spacebar trackpad cursor glide).
-- **Taptic Haptic Strength Presets (`Key Sound`):** Choose `Off` / `Soft` / `Medium` / `Crisp` with live Test button.
-- **Text Sticker Studio 2.0:** Swipe **LEFT** for 10 themes, swipe **UP** for font & card styles (`Solid` / `Frosted` / `Outline`), tap **★** to save Favorites.
-- **Backup & Restore (`Drawer`):** 1-file JSON export/import for settings, streak, clipboard toggle & sticker favorites (raw BYOK API key excluded for safety).
-- **Hardened Auto-Updater + Fresh FAQs:** SHA-256 checksum verification, 3× auto-retry, GitHub rate-limit handling, silent AdMob fallback ready behind Unity Ads, and all outdated billing FAQs replaced with accurate free-coins FAQs.
-- **From `v2.2.4`:** Direct 1-tap in-app APK installer (`REQUEST_INSTALL_PACKAGES` + `FileProvider`).
+- **Removed BYOK:** Clean built-in AI experience — **10/10 free daily AI credits** + optional **+5 free credits** per rewarded ad.
+- **Inline AI Chips (Free Credits):** `Fix`, `EN`, `Polite`, and `Short` chips now run directly with built-in AI credits (no API key needed).
+- **Quick Domains on `.` Key:** Long-press period (`.`) for `.com`, `.in`, `@gmail.com`, `.org`, and `.net`.
+- **Typing Stats & Text Shortcuts (`Drawer`):** Live Today/All-Time Words, Coins & Streak card + quick link to Text Shortcuts.
+- **Backspace Swipe Preview Bubble:** Live floating red pill shows the exact deleted word(s) as you swipe left.
+- **Backup File Picker (`ACTION_OPEN_DOCUMENT`):** Import JSON backup files straight from storage (no copy-paste needed).
+- **Improved Liquid Glass Update UI:** Same compact card size with cleaner bullet layout, visible scrollbar, and every update change easy to scroll & read.
+- **~2.1 MB Smaller APK:** Optimized **241 sticker PNGs** and **3 Lottie animations** with zero visual/filename breaks (WhatsApp Status Saver kept intact!).
 
 ---
 
 ## Installation
 
-1. Go to [**Releases**](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) and download **`IOS_KEYBORD_V2.2.5.apk`**.
+1. Go to [**Releases**](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) and download **`IOS_KEYBORD_V2.2.6.apk`**.
 2. Open the downloaded file on your Android device (Android 10 / SDK 29+, `arm64-v8a`).
 3. If prompted, allow **Install unknown apps** for your browser or file manager.
 4. Open **iOS Keyboard**, tap **Enable Keyboard** → select **iOS Keyboard** as your active input method.
@@ -140,7 +138,7 @@ Designed to feel refined, fast, and expressive out of the box, it combines curat
 | --- | --- |
 | **App Name** | iOS Keyboard |
 | **Package ID** | `com.keyboard.ios` |
-| **Latest Version** | `2.2.5` (`versionCode: 225`) |
+| **Latest Version** | `2.2.6` (`versionCode: 226`) |
 | **Architecture** | `arm64-v8a` |
 | **Minimum Android** | Android 10 (API 29) |
 | **Target SDK** | Android 16 (API 36) |
