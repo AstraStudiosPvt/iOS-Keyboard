@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/github/v/release/AstraStudiosPvt/iOS-Keyboard?label=Latest%20Release&color=007AFF&style=for-the-badge" alt="Latest Release" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Android%2010%2B%20(arm64)-34C759?style=for-the-badge" alt="Android 10+" />
-  <img src="https://img.shields.io/badge/Version-2.3.0-111827?style=for-the-badge" alt="Version 2.3.0" />
+  <img src="https://img.shields.io/badge/Version-2.3.1-111827?style=for-the-badge" alt="Version 2.3.1" />
   <a href="https://t.me/AastraStudios">
     <img src="https://img.shields.io/badge/Telegram-AastraStudios-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" />
   </a>
@@ -24,7 +24,7 @@
   &nbsp;&bull;&nbsp;
   <a href="#features">Features</a>
   &nbsp;&bull;&nbsp;
-  <a href="#whats-new-in-v230">What's New</a>
+  <a href="#whats-new-in-v231">What's New</a>
   &nbsp;&bull;&nbsp;
   <a href="#installation">Installation</a>
   &nbsp;&bull;&nbsp;
@@ -35,7 +35,7 @@
 
 <p align="center">
   <a href="https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20Version-v2.3.0%20APK-007AFF?style=for-the-badge" alt="Download Latest Version" />
+    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20Version-v2.3.1%20APK-007AFF?style=for-the-badge" alt="Download Latest Version" />
   </a>
 </p>
 
@@ -96,23 +96,24 @@ Designed to feel refined, fast, and expressive out of the box, it combines curat
 ### Liquid Glass Auto-Updater
 - Automatically checks this repository's [latest GitHub Release](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) once per launch.
 - When a newer version is published, displays a native **iOS Liquid Glass update sheet** with app icon, changelog, file size, and an inline progress bar downloader.
-- Tap the version label (`V 2.3.0`) inside the navigation drawer anytime to check for updates manually.
+- Tap the version label (`V 2.3.1`) inside the navigation drawer anytime to check for updates manually.
 
 ### Privacy & Polish
 - Clean **in-app Liquid UI Privacy Policy**, direct APK share from inside the app, iOS-style exit confirmation dialog, zero built-in cross-promo popups, and automatic panel crash protection.
 
 ---
 
-## What's New in `v2.3.0`
+## What's New in `v2.3.1`
 
-- **Persistent Blue Update Banner on Keyboard Strip:** Whenever a newer GitHub release is available, a sleek **iOS Blue Update bar** (`Update Available • vX.X.X`) stays pinned directly above the keyboard toolbar — no dismiss button, vanishes automatically once you update, while typing & all keyboard tools keep working 100% normally. Tap it to jump straight into the in-app Liquid Glass updater.
-- **From `v2.2.9`:** Instant pre-warmed inline Mic (`FastVoiceHelper`, `<16ms` strip open) + 2-minute zero-quota GitHub redirect background update polling (`15-min` `WorkManager` fallback) + heads-up top notifications.
+- **Removed Calculator & OTP Pills Completely:** Stripped the floating math pill (`= -1 ↵`), OTP paste pill, and Clipboard OTP filter tab (`All / Pinned / Links` only) for a super clean, distraction-free keyboard strip.
+- **Kept Persistent Blue Update Banner (`v2.3.0`):** Sleek iOS Blue update bar stays pinned above the toolbar whenever a new version is available (auto-hides once updated).
+- **From `v2.2.9`:** Instant pre-warmed inline Mic (`FastVoiceHelper`) + 2-minute zero-quota background update checks (`15-min` `WorkManager` fallback) + heads-up notifications.
 
 ---
 
 ## Installation
 
-1. Go to [**Releases**](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) and download **`IOS_KEYBORD_V2.3.0.apk`**.
+1. Go to [**Releases**](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) and download **`IOS_KEYBORD_V2.3.1.apk`**.
 2. Open the downloaded file on your Android device (Android 10 / SDK 29+, `arm64-v8a`).
 3. If prompted, allow **Install unknown apps** for your browser or file manager.
 4. Open **iOS Keyboard**, tap **Enable Keyboard** → select **iOS Keyboard** as your active input method.
@@ -132,7 +133,7 @@ Designed to feel refined, fast, and expressive out of the box, it combines curat
 | --- | --- |
 | **App Name** | iOS Keyboard |
 | **Package ID** | `com.keyboard.ios` |
-| **Latest Version** | `2.3.0` (`versionCode: 230`) |
+| **Latest Version** | `2.3.1` (`versionCode: 231`) |
 | **Architecture** | `arm64-v8a` |
 | **Minimum Android** | Android 10 (API 29) |
 | **Target SDK** | Android 16 (API 36) |
