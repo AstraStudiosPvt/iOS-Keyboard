@@ -33,6 +33,12 @@
 
 ---
 
+<p align="center">
+  <a href="https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest">
+    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20Version-v2.2.2%20APK-007AFF?style=for-the-badge" alt="Download Latest Version" />
+  </a>
+</p>
+
 ## About
 
 **iOS Keyboard** brings a clean, responsive iOS-style typing experience to Android — crafted by **Shivu OFC / Aastra Studios**.
@@ -115,6 +121,12 @@ Designed to feel refined, fast, and expressive out of the box, it combines curat
 5. Future updates install smoothly **in-place** (same signing certificate — your themes, coins, and clipboard pins are preserved!).
 
 ---
+
+<p align="center">
+  <a href="https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest">
+    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20Version-Releases-007AFF?style=for-the-badge" alt="Download Latest Version" />
+  </a>
+</p>
 
 ## App Details
 
