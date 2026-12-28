@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/github/v/release/AstraStudiosPvt/iOS-Keyboard?label=Latest%20Release&color=007AFF&style=for-the-badge" alt="Latest Release" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Android%2010%2B%20(arm64)-34C759?style=for-the-badge" alt="Android 10+" />
-  <img src="https://img.shields.io/badge/Version-2.2.9-111827?style=for-the-badge" alt="Version 2.2.9" />
+  <img src="https://img.shields.io/badge/Version-2.3.0-111827?style=for-the-badge" alt="Version 2.3.0" />
   <a href="https://t.me/AastraStudios">
     <img src="https://img.shields.io/badge/Telegram-AastraStudios-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" />
   </a>
@@ -24,7 +24,7 @@
   &nbsp;&bull;&nbsp;
   <a href="#features">Features</a>
   &nbsp;&bull;&nbsp;
-  <a href="#whats-new-in-v229">What's New</a>
+  <a href="#whats-new-in-v230">What's New</a>
   &nbsp;&bull;&nbsp;
   <a href="#installation">Installation</a>
   &nbsp;&bull;&nbsp;
@@ -35,7 +35,7 @@
 
 <p align="center">
   <a href="https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20Version-v2.2.9%20APK-007AFF?style=for-the-badge" alt="Download Latest Version" />
+    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20Version-v2.3.0%20APK-007AFF?style=for-the-badge" alt="Download Latest Version" />
   </a>
 </p>
 
@@ -96,24 +96,23 @@ Designed to feel refined, fast, and expressive out of the box, it combines curat
 ### Liquid Glass Auto-Updater
 - Automatically checks this repository's [latest GitHub Release](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) once per launch.
 - When a newer version is published, displays a native **iOS Liquid Glass update sheet** with app icon, changelog, file size, and an inline progress bar downloader.
-- Tap the version label (`V 2.2.9`) inside the navigation drawer anytime to check for updates manually.
+- Tap the version label (`V 2.3.0`) inside the navigation drawer anytime to check for updates manually.
 
 ### Privacy & Polish
 - Clean **in-app Liquid UI Privacy Policy**, direct APK share from inside the app, iOS-style exit confirmation dialog, zero built-in cross-promo popups, and automatic panel crash protection.
 
 ---
 
-## What's New in `v2.2.9`
+## What's New in `v2.3.0`
 
-- **Instant Mic Launch (`FastVoiceHelper`):** Eliminated the 2–3s mic delay! Pre-warms and reuses a single inline `SpeechRecognizer` (even on Android 12/13, bypassing slow full-IME switching), snaps the voice strip open immediately (`<16ms`), streams live partial words, and shows `Processing...` cleanly until commit.
-- **2-Minute Background Update Checker:** Polls every **2 minutes** via a zero-quota GitHub redirect check while the keyboard/app process is active (plus `15-min` `WorkManager` OS-minimum fallback), firing heads-up top notifications with zero API rate-limit issues.
-- **From `v2.2.8`:** 5 new Unicode fonts (*Small Caps, Squared, Negative Square, Circled, Script Light*), 12 glossy *Daily Vibes* stickers, 85 pinned emojis, Liquid Glass long-press popups, compact 2×3 `.` popup, and a clean top strip.
+- **Persistent Blue Update Banner on Keyboard Strip:** Whenever a newer GitHub release is available, a sleek **iOS Blue Update bar** (`Update Available • vX.X.X`) stays pinned directly above the keyboard toolbar — no dismiss button, vanishes automatically once you update, while typing & all keyboard tools keep working 100% normally. Tap it to jump straight into the in-app Liquid Glass updater.
+- **From `v2.2.9`:** Instant pre-warmed inline Mic (`FastVoiceHelper`, `<16ms` strip open) + 2-minute zero-quota GitHub redirect background update polling (`15-min` `WorkManager` fallback) + heads-up top notifications.
 
 ---
 
 ## Installation
 
-1. Go to [**Releases**](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) and download **`IOS_KEYBORD_V2.2.9.apk`**.
+1. Go to [**Releases**](https://github.com/AstraStudiosPvt/iOS-Keyboard/releases/latest) and download **`IOS_KEYBORD_V2.3.0.apk`**.
 2. Open the downloaded file on your Android device (Android 10 / SDK 29+, `arm64-v8a`).
 3. If prompted, allow **Install unknown apps** for your browser or file manager.
 4. Open **iOS Keyboard**, tap **Enable Keyboard** → select **iOS Keyboard** as your active input method.
@@ -133,7 +132,7 @@ Designed to feel refined, fast, and expressive out of the box, it combines curat
 | --- | --- |
 | **App Name** | iOS Keyboard |
 | **Package ID** | `com.keyboard.ios` |
-| **Latest Version** | `2.2.9` (`versionCode: 229`) |
+| **Latest Version** | `2.3.0` (`versionCode: 230`) |
 | **Architecture** | `arm64-v8a` |
 | **Minimum Android** | Android 10 (API 29) |
 | **Target SDK** | Android 16 (API 36) |
